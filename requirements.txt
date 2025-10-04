@@ -1,0 +1,13 @@
+# Для завдань task_01.py, task_02.py, task_02_1.py, task_06.py:
+colorama>=0.4.4
+
+# Для завдань task_02.py, task_02_1.py:
+matplotlib==3.8.2
+numpy>=1.21.0
+
+# Для тестування (test_task_02.py):
+pytest>=7.0.0
+
+# Для завдань task_04.py, task_05.py:
+networkx==3.2.1
+matplotlib==3.8.2
